@@ -1,0 +1,4 @@
+﻿Fitted_on,Tested_on,Wells,AUC,Brier
+plates except 1,plate 1,384,0.915,0.1128
+plates except 2,plate 2,384,0.908,0.1198
+all plates,all plates (same data),768,0.921,0.1065

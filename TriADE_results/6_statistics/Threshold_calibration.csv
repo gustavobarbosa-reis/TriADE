@@ -1,0 +1,4 @@
+﻿Fitted_on,Tested_on,Present_threshold_cps,Absent_threshold_cps,called_present,false_present,called_absent,products_missed,to_HPLC_MS,wells,false_present_%,products_missed_%,Note
+all plates,all plates (same data),720000.0,60000.0,153,7,56,6,559,768,0.91,0.78,
+plates except 1,plate 1,1140000.0,140000.0,33,1,136,18,215,384,0.26,4.69,
+plates except 2,plate 2,760000.0,40000.0,88,4,4,1,292,384,1.04,0.26,
